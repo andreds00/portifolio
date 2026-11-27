@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfólio | André Doria Santos</title>
+    <link rel="stylesheet" href="styles/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  </head>
+
+  <body>
+    <!-- Navegação Responsiva -->
+    <nav class="navbar">
+      <div class="logo">André<span>.dev</span></div>
+
+      <!-- Botão Hambúrguer Mobile -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#experiencias">Experiências</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header class="hero revelar">
+      <div class="hero-container">
+        <div class="profile-img-wrapper">
+          <img
+            src="imagens/foto-perfil.jpg"
+            alt="Foto de perfil de André Doria Santos" />
+        </div>
+        <div class="hero-text">
+          <span class="badge">Desenvolvedor em Formação</span>
+          <h1 id="titulo-principal">André Doria Santos</h1>
+          <p>
+            Analista e Desenvolvedor de Sistemas focado em criar soluções
+            modernas, eficientes e de alto impacto.
+          </p>
+          <div class="hero-buttons">
+            <a href="#contato" class="btn btn-primary">Fale Comigo</a>
+            <a
+              href="https://github.com/andreds00"
+              target="_blank"
+              class="btn btn-secondary">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/andredoriasantos" 
+              target="_blank"
+              class="btn btn-secondary">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Sobre Mim -->
+      <section id="sobre" class="section section-about revelar">
+        <h2 class="section-title title-about">Sobre Mim</h2>
+        <div class="about-card">
+          <p>
+            Olá! Sou o André, apaixonado por tecnologia,
+            aprendizado e novos desafios. Gosto de entender como as coisas
+            funcionam, resolver problemas e colaborar com pessoas para
+            transformar ideias em soluções.
+          </p>
+          <p>
+            Atualmente, curso Análise e Desenvolvimento de Sistemas na Fatec
+            Carapicuíba e sou formado como Técnico em Desenvolvimento de
+            Sistemas pelo Senai Osasco. Ao longo da minha trajetória,
+            desenvolvi habilidades técnicas e interpessoais que me ajudam a
+            aprender rapidamente, trabalhar em equipe e me adaptar a diferentes
+            desafios.
+          </p>
+          <p>
+            Estou sempre buscando evoluir, adquirir novos conhecimentos e
+            construir uma carreira sólida na área de tecnologia, contribuindo de
+            forma positiva por onde passo.
+          </p>
+
+          <aside class="curiosity-box">
+            <h3>📌 Curiosidade</h3>
+            <p>Meu primeiro código foi um "Olá Mundo" em Python!</p>
+          </aside>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="section revelar">
+          <h2 class="section-title">Habilidades & Tecnologias</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>HTML5</h3>
+                <span class="level">Intermediário • 24 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>CSS3</h3>
+                <span class="level">Intermediário • 24 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>JavaScript</h3>
+                <span class="level">Básico • 12 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>React</h3>
+                <span class="level">Intermediário • 12 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>Node.js</h3>
+                <span class="level">Básico • 18 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>MySQL</h3>
+                <span class="level">Básico • 12 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>Java</h3>
+                <span class="level">Básico • 11 meses</span>
+              </div>
+            </div>
+            <div class="skill-card">
+              <div class="skill-info">
+                <h3>Programação Linux</h3>
+                <span class="level">Básico • 6 meses</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Hobbies & Galeria -->
+        <section id="hobbies" class="section revelar">
+          <h2 class="section-title">Hobbies & Interesses</h2>
+          <div class="hobbies-gallery">
+            <div class="gallery-card">
+              <img src="imagens/futebol.jpg" alt="Futebol" />
+              <div class="card-caption">
+                <h3>Futebol</h3>
+                <p>Prática de esportes e trabalho em equipe</p>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="imagens/volei.jpg" alt="Vôlei de praia" />
+              <div class="card-caption">
+                <h3>Vôlei</h3>
+                <p>Integração e dinamismo</p>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="imagens/academia.jpg" alt="Academia" />
+              <div class="card-caption">
+                <h3>Academia</h3>
+                <p>Disciplina e saúde</p>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="imagens/serie.jpg" alt="Séries" />
+              <div class="card-caption">
+                <h3>Séries</h3>
+                <p>Entretenimento e inspiração</p>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="imagens/programacao.png"
+                alt="Códiggos em Python na tela de computador" />
+              <div class="card-caption">
+                <h3>Programar</h3>
+                <p>Estudos e curiosidade</p>
+              </div>
+            </div>
+            <div class="gallery-card">
+              <img src="imagens/acampar.jpg"
+                alt="Uma pessoa vendo a paisagem no seu acamapamento" />
+              <div class="card-caption">
+                <h3>Acampamento</h3>
+                <p>Aventura e espiritualidade</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="experiencias" class="section revelar">
+          <h2 class="section-title title-about">Experiências profissionais</h2>
+
+          <div class="experiencias-lista">
+            <div class="gallery-card revelar">
+              <img src="imagens/banner-2clicks.jpg" alt="Banner da 2Clicks">
+              <div class="card-caption">
+                <h3>2Clicks | Estagiário de Curadoria de Produto Digital</h3>
+                <p>
+                  A 2Clicks é uma startup do ecossistema Inovabra que desenvolve
+                  um
+                  aplicativo hiperlocal voltado para conectar os usuários a
+                  estabelecimentos, serviços, eventos e informações relevantes
+                  de sua
+                  cidade.
+                </p>
+                <p>
+                  Como estagiário de Curadoria de Produto Digital, participei da
+                  organização e atualização de conteúdos da plataforma,
+                  garantindo a
+                  qualidade das informações disponibilizadas aos usuários. Por
+                  atuar em
+                  um ambiente de startup, também tive contato com diferentes
+                  áreas da
+                  empresa, contribuindo com demandas relacionadas a suporte ao
+                  usuário,
+                  tecnologia, marketing e processos comerciais.
+                </p>
+              </div>
+            </div>
+
+            <div class="gallery-card revelar">
+              <img src="imagens/banner-seduc.jpg" alt="Banner da 2Clicks">
+              <div class="card-caption">
+                <h3>SEDUC | PROATI - Secretaria da Educação do Estado de São
+                  Paulo (SEDUC) | Estagiário de Suporte Técnico</h3>
+                <p>Atuei como Estagiário de Suporte Técnico N1 (Help Desk),
+                  prestando suporte aos docentes e alunos e auxiliando na
+                  resolução de
+                  problemas relacionados aos equipamentos, manutenção dos
+                  equipamentos e no auxilio no uso de ferramentas digitais.
+                  <br>
+                  Durante essa experiência, desenvolvi habilidades de
+                  atendimento, comunicação e resolução de problemas, além de
+                  processos de
+                  suporte de TI.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="section revelar">
+          <h2 class="section-title">Vamos Conversar?</h2>
+          <div class="contact-container">
+            <div class="social-links">
+              <h3>Conecte-se comigo</h3>
+              <a href="https://github.com/andreds00" target="_blank"
+                class="social-btn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="https://linkedin.com/in/andredoriasantos"
+                target="_blank"
+                class="social-btn">
+                <i class="fab fa-linkedin"></i> LinkedIn
+              </a>
+              <a href="mailto:andredorisantos07@gmail.com" class="social-btn">
+                <i class="fas fa-envelope"></i> E-mail
+              </a>
+            </div>
+
+            <form class="contact-form" id="formContato">
+              <div class="form-group">
+                <label for="nomeContato">Nome</label>
+                <input type="text" id="nomeContato" placeholder="Seu nome"
+                  required minlength="3" />
+              </div>
+
+              <div class="form-group">
+                <label for="emailContato">E-mail</label>
+                <input type="email" id="emailContato"
+                  placeholder="seu@email.com"
+                  required />
+              </div>
+
+              <div class="form-group">
+                <label for="assuntoSelect">Assunto</label>
+                <select id="assuntoSelect">
+                  <option disabled selected>Escolha uma das opções</option>
+                  <option value="Oportunidade de Trabalho">Oportunidade de
+                    Trabalho</option>
+                  <option value="Projeto / Freelance">Projeto /
+                    Freelance</option>
+                  <option value="Dúvida ou Sugestão">Dúvida ou
+                    Sugestão</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagemContato">Mensagem</label>
+                <textarea
+                  id="mensagemContato"
+                  rows="4"
+                  placeholder="Escreva sua mensagem aqui..."
+                  required
+                  minlength="10"></textarea>
+              </div>
+              <div id="feedback" style="color:red"></div>
+
+              <button type="submit" class="btn btn-primary btn-full">Enviar
+                Mensagem</button>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 André Doria Santos. Todos os direitos reservados.</p>
+      </footer>
+
+      <script src="js/script.js"></script>
+    </body>
+  </html>
