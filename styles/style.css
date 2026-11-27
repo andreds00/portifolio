@@ -311,11 +311,16 @@ main {
   gap: 1.5rem;
 }
 
+
 .gallery-card {
   border-radius: 12px;
   overflow: hidden;
   background-color: var(--bg-card);
   border: 1px solid var(--border-color);
+}
+.gallery-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--accent-color);
 }
 
 #experiencias .experiencias-lista {
